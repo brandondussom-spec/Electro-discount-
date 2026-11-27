@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Electro Discount - boutique d'électroménager en préparation.">
+  <title>Electro Discount | Électroménager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">ÉLECTROMÉNAGER • PROJET DE BOUTIQUE EN LIGNE</div>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Electro Discount accueil"><span>⚡</span> ELECTRO <b>DISCOUNT</b></a>
+    <nav><a href="#catalogue">Catalogue</a><a href="#engagements">Nos services</a></nav>
+    <button class="cart-button" id="cartToggle">Panier <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">BIENVENUE CHEZ ELECTRO DISCOUNT</p>
+        <h1>Équipez votre maison.<br><em>Maîtrisez votre budget.</em></h1>
+        <p>Une sélection d’électroménager pour simplifier votre quotidien.</p>
+        <a class="primary" href="#catalogue">Découvrir le catalogue</a>
+        <p class="notice">Boutique en construction — aucune commande ni aucun paiement réel n’est activé.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="appliance fridge"><div></div></div><div class="appliance washer"><div></div></div></div>
+    </section>
+
+    <section class="benefits" id="engagements">
+      <div><strong>🇫🇷</strong><span>Projet de vente en France</span></div>
+      <div><strong>✓</strong><span>Fournisseurs en cours de validation</span></div>
+      <div><strong>♧</strong><span>Service client à construire</span></div>
+    </section>
+
+    <section class="catalogue" id="catalogue">
+      <div class="section-head"><div><p class="eyebrow">LA SÉLECTION</p><h2>Nos catégories</h2></div><span class="tag">Produits de démonstration</span></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="Tous">Tout voir</button>
+        <button class="filter" data-filter="Lavage">Lavage</button>
+        <button class="filter" data-filter="Froid">Froid</button>
+        <button class="filter" data-filter="Cuisine">Cuisine</button>
+      </div>
+      <div class="products" id="products"></div>
+      <p class="notice bottom-notice">Les articles et prix affichés sont fictifs, uniquement destinés à tester l’interface. Ils ne correspondent pas à un stock fournisseur vérifié.</p>
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel" aria-label="Panier" aria-hidden="true">
+    <div class="cart-head"><h2>Votre panier</h2><button id="cartClose" aria-label="Fermer">✕</button></div>
+    <div id="cartItems" class="cart-items"><p>Votre panier est vide.</p></div>
+    <div class="cart-foot"><div class="total"><span>Total indicatif</span><strong id="cartTotal">0,00 €</strong></div><button class="primary full" id="checkoutInfo">Étape de commande désactivée</button><small>Aucun paiement ni envoi de commande n’est possible dans cette version.</small></div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <footer>
+    <div class="brand"><span>⚡</span> ELECTRO <b>DISCOUNT</b></div>
+    <p>Projet de boutique en préparation.</p>
+    <div class="footer-links"><a href="mentions-legales.html">Mentions légales (à compléter)</a><a href="confidentialite.html">Confidentialité (à compléter)</a><a href="contact.html">Contact (à compléter)</a></div>
+    <small>© <span id="year"></span> Electro Discount</small>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
